@@ -2,7 +2,7 @@
 
 Di provinsi mana perempuan sudah relatif setara di sekolah, tetapi masih tertinggal di dunia kerja? Proyek ini mengelompokkan 38 provinsi Indonesia berdasarkan delapan indikator kesenjangan gender dari Badan Pusat Statistik (BPS), dengan nilai rata-rata 2020–2024. Tiga metode klaster dibandingkan: K-Means, Fuzzy C-Means (FCM), dan Ward. Hasilnya disajikan dalam dashboard interaktif **Peta Paradoks**.
 
-- **Dashboard interaktif:** ['Peta-Paradoks'](https://github.com/RahiyangRaja/peta-paradoks/blob/main/index.html)
+- **Dashboard interaktif:** https://rahiyangraja.github.io/Tipologi-Kesenjangan-Gender-Provinsi/
 - **Analisis:** ['Analysis_Tipologi Kesenjangan Gender.ipynb'](Tipologi_Kesenjangan_Gender_Provinsi_Paradoks_Pendidikan_dan_Kerja_Perempuan_Analysis.ipynb)
 
 ## Temuan utama
