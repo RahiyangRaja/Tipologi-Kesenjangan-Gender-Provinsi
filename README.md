@@ -124,14 +124,13 @@ Nomor klaster FCM dan Ward di notebook berbeda dari dashboard. Di dashboard, nom
 
 ## Tim
 
-Kelompok 7, Data Mining:
-
+- Rahiyang Raja Niskala P.
 - Abdul Aziz Nur Sani
 - Anolius Laia
 - Asrial Qodri Siregar
 - David Christian
 - Muhammad Iqbal Ali M. H.
-- Rahiyang Raja Niskala P.
+
 
 Dosen pengampu: Dr. Anindya Apriliyanti Pravitasari, S.Si., M.Si.
 
