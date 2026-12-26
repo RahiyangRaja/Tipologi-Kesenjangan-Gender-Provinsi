@@ -5,7 +5,7 @@ Di provinsi mana perempuan sudah relatif setara di sekolah, tetapi masih terting
 Tugas mata kuliah Data Mining, Kelompok 7, S1 Statistika, FMIPA, Universitas Padjadjaran.
 
 - **Dashboard interaktif:** ['Peta-Paradoks'](https://github.com/RahiyangRaja/peta-paradoks/blob/main/index.html)
-- **Analisis:** [Baca analisis](https://claude.ai/artifact/KC3Q2f11eMG928e7Te2gss) (berkas: [notebook Python](Tipologi_Kesenjangan_Gender_Provinsi_Paradoks_Pendidikan_dan_Kerja_Perempuan_Analysis.ipynb))
+- **Analisis:** ['Tipologi_Kesenjangan_Gender_Provinsi_Paradoks_Pendidikan_dan_Kerja_Perempuan_Analysis.ipynb'](Tipologi_Kesenjangan_Gender_Provinsi_Paradoks_Pendidikan_dan_Kerja_Perempuan_Analysis.ipynb)
 
 ## Temuan utama
 
