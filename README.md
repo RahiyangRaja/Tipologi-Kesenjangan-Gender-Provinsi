@@ -122,7 +122,7 @@ Nomor klaster FCM dan Ward di notebook berbeda dari dashboard. Di dashboard, nom
 - **Paradoks bersifat relatif.** Ambangnya memakai median, jadi daftar provinsinya bisa berubah jika ambang atau datanya berubah.
 - **Indikator beririsan.** IPG, IDG, dan IKG beririsan dengan variabel input, jadi bukan bukti terpisah untuk mendukung hasil klaster.
 
-## Tim
+## Penyusun
 
 - Rahiyang Raja Niskala P.
 - Abdul Aziz Nur Sani
